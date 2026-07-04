@@ -1,0 +1,6 @@
+{
+  "name": "EduPrep",
+  "description": "Study and Quizzing app for competitive exams and academic subjects with password-protected admin dashboard and real-time mock cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
